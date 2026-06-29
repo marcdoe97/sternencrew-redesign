@@ -1,0 +1,10 @@
+{
+  "name": "sternencrew-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modernisierte Sternencrew-Webseite mit Sidebar-Navigation, Shop-Abspruengen und Ludothek-Embed.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
